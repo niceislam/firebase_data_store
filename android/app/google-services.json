@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312822988920",
+    "project_id": "amar-app-d00e1",
+    "storage_bucket": "amar-app-d00e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312822988920:android:50a38853365691948dad8d",
+        "android_client_info": {
+          "package_name": "com.example.firebase_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCAJ4yO63rOrbGD0Jf73cZRMFu3XqWkkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
